@@ -6,7 +6,7 @@ A first-person psychological exploration game built in Unity, where atmosphere a
 
 **Complete and fully playable.** This was developed solo as my major academic project for my BSc in Information Technology, built over **2–3 months**. Every core system listed below is implemented and working end-to-end — only a few minor bugs remain. **Not yet published** anywhere; this repository is a code/portfolio showcase, not a release.
 
-I used AI-assisted development tools (e.g. GitHub Copilot / Claude) throughout to speed up implementation and keep the codebase clean — used as a productivity aid for writing and debugging logic faster, not as a substitute for the actual game design and engineering decisions, which are my own.
+I used AI-assisted development tools throughout to speed up implementation and keep the codebase clean — used as a productivity aid for writing and debugging logic faster, not as a substitute for the actual game design and engineering decisions, which are my own.
 
 ## 📖 Story
 
