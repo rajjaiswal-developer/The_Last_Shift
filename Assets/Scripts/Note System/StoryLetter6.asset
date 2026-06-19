@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5dbfbcc4a0a56444c914c2b590eca782, type: 3}
+  m_Name: StoryLetter6
+  m_EditorClassIdentifier: 
+  title: "Aanya\u2019s Journal Entry #2"
+  content: "\"From Aanya\u2019s Journal\"\r\nI\u2019m writing this because I don\u2019t
+    know who else to tell.\r\nEver since I joined here, I\u2019ve been hearing that
+    same intercom sound \u2014 the one from Room 200.\r\nAt first, I thought it was
+    a prank. But when I listened carefully, I heard crying. A woman saying the same
+    thing again and again \u2014\r\n\r\n\u201CHe promised me he\u2019ll come back.\u201D\r\n\r\nI
+    asked Manager Mahesh about it. He scolded me, said not to bring \u201Cold stories\u201D
+    again.\r\n\r\nBut last night, I saw her. A woman in a red saree, hair wet, standing
+    near the basement door. She turned toward me and whispered,\r\n\r\n\u201CYou
+    know the truth, Aanya. Finish what I couldn\u2019t.\u201D\r\n\r\nSince then,
+    lights flicker whenever I walk here. I think she\u2019s trying to tell me something.\r\nI
+    think her name is Riya."
+  icon: {fileID: 0}

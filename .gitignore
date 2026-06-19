@@ -1,0 +1,9 @@
+/*
+!/.gitignore
+!/README.md
+!/ProjectSettings
+!/Packages
+!/Assets
+/Assets/*
+!/Assets/Scripts
+!/Assets/Scripts.meta

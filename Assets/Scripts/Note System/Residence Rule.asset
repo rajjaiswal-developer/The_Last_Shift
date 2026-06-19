@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5dbfbcc4a0a56444c914c2b590eca782, type: 3}
+  m_Name: Residence Rule
+  m_EditorClassIdentifier: 
+  title: Residence Rules
+  content: "AST RESIDENCES HOUSE RULES  \r\n\n\u2022 No visitors after 11 PM  \r\n\u2022
+    Tenants must not enter service corridors  \r\n\u2022 Report all maintenance issues
+    by morning  \r\n\u2022 Hallway lights operate on motion sensors \u2014 brief
+    flickering is normal  \r\n\u2022 If flickering continues without movement, contact
+    staff immediately  \r"
+  icon: {fileID: 0}

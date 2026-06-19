@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5dbfbcc4a0a56444c914c2b590eca782, type: 3}
+  m_Name: StoryLetter5
+  m_EditorClassIdentifier: 
+  title: The 3 AM Call
+  content: "\"Maintenance Log: March 14\"\r\nReplaced tube light in 3rd-floor hallway.\r\n\r\nRepaired
+    intercom line \u2014 but still getting static noise only from extension 200.
+    (Strange \u2014 that room has been empty since \u201Cthe incident.\u201D)\r\n\r\nManager
+    said ignore it. \u201CTechnical glitch,\u201D he says. But the line rings every
+    night at 3:00 AM sharp.\r\n\r\nI once picked up the call.\r\nA woman whispered:\r\n\r\n\u201CWhy
+    did he do this to me?\u201D\r\n\r\nI dropped the receiver. I never answered that
+    line again.\r\nNow even when the phone is unplugged, I still hear that static
+    in my dreams.\r\n\r\n\u2014 Ramesh (Maintenance Dept.)\r"
+  icon: {fileID: 0}

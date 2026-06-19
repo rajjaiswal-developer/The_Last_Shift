@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5dbfbcc4a0a56444c914c2b590eca782, type: 3}
+  m_Name: StoryLetter1
+  m_EditorClassIdentifier: 
+  title: "Night Supervisor\u2019s Letter"
+  content: "Dear Team,\r\n\nI want to welcome you all to Aster Residences. This building
+    has been our home and workplace for many years. But since Riya Deshmukh\u2019s
+    death, strange things have started happening around here. Lights flicker without
+    any reason, we sometimes hear unexpected noises, and some people feel an similar
+    presence.\r\n\nThe building is old, of course, and electrical issues are common.
+    However, I urge you all to be careful, especially during night shifts. Some staff
+    have reported seeing shadows at the corner of their eyes, but I ask you not to
+    let rumors scare you. Focus on your work, report problems through the proper
+    channels, and support one another.\r\n\nRemember, it is a job. But safety is
+    our first priority.\r\n\n\u2013 M. Patel, Night Supervisor"
+  icon: {fileID: 21300000, guid: 091588d3c1e99c34091906a3919e9354, type: 3}

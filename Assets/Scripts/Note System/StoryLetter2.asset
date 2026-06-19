@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5dbfbcc4a0a56444c914c2b590eca782, type: 3}
+  m_Name: StoryLetter2
+  m_EditorClassIdentifier: 
+  title: "Aanya\u2019s Journal Entry #1"
+  content: "Today was my first night working at Aster Residences. The moment I stepped
+    inside, I felt a strange coldness. The lights were flickering in the lobby, and
+    the silence was heavy. I couldn\u2019t help but think of home \u2014 Ma\u2019s
+    cooking, Papa\u2019s laughter on the balcony.\r\n\r\nI\u2019m happy that I got
+    this job, even though the nights are scary. Sometimes I hear whispers, but when
+    I turn, there is no one there. I try to believe it\u2019s just my imagination
+    or tiredness. Still, I need to be strong.\r\n\r\nI will keep writing, hoping
+    to find comfort on these pages.\r\n\u201CIf the silence of this place could talk,
+    I feel it would have stories no one wants to hear.\u201D\r"
+  icon: {fileID: 0}
